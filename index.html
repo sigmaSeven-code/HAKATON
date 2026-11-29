@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <header>
+   <div><p id="name">IRON PULSE FEST</p></div>
+   <nav>
+      <a href="#Lineup">Lineup</a>
+      <a href="#Schedule">Schedule</a>
+      <a href="#Tickets">Tickets</a>
+   </nav>
+   </header>
+
+   <main>
+      <section id='Hero'>
+         <div id="info">
+            <p id="date">17-18 июля 2027</p>
+            <h1>IRON PULSE FEST</h1>
+            <p id="motto">ДВА ДНЯ. ОДНА СЦЕНА. ЧИСТЫЙ МЕТАЛ</p>
+            <p id="disc">Приготовься к двум дням сокрушительных риффов, мощного звука и невероятной энергии!
+            IRON PULSE FEST объединяет поклонников металкора, дэт-метала, трэш-метала и альтернативного метала.
+            Шесть групп, два дня живых выступлений и атмосфера, которую невозможно забыть.</p>
+            <a class="buy_tick" href="#Tickets">КУПИТЬ БИЛЕТ</a>
+         </div>
+         <div>
+            <img src="RICKY.jpg" alt="concert_photo">
+         </div>
+      </section>
+      <section id="Lineup">
+         <h2>УЧАСТНИКИ ФЕСТИВАЛЯ</h2>
+         <div class="cards">
+            <article class="band-card">
+               <img src="IMAGES/Motionless_in_White_-_Rock_am_Ring_2017-AL2878.jpg">
+               <div class="band-info"><h3>MOTIONLESS IN WHITE</h3>
+               <p>METALCORE</p></div>
+            </article>
+            <article class="band-card">
+               <img src="IMAGES/Knocked_Loose_2024.jpg">
+               <div class="band-info"><h3>KNOCKED LOOSE</h3>
+               <p>HARDCORE/METALCORE</p></div>
+            </article>
+            <article class="band-card">
+               <img src="IMAGES/Wage-War-Featured.jpg">
+               <div class="band-info"><h3>WAGE WAR</h3>
+               <p>METALCORE</p></div>
+            </article>
+            <article class="band-card">
+               <img src="IMAGES/SPIRITBOX-C-18.jpg">
+               <div class="band-info"><h3>SPIRITBOX</h3>
+               <p>PROGRESSIVE METALCORE</p></div>
+            </article>
+            <article class="band-card">
+               <img src="IMAGES/KUBLAI_KHAN_TX_WTR25_DAY2__JMULKA-9048_1024x1024.jpg">
+               <div class="band-info"><h3>KUBLAI KHAN TX</h3>
+               <p>METALLIC HARDCORE</p></div>
+            </article>
+            <article class="band-card">
+               <img src="IMAGES/THROWN.jpg">
+               <div class="band-info"><h3>THROWN</h3>
+               <p>HARDCORE/METALCORE</p></div>
+            </article>
+         </div>
+      </section>
+      <section id="Schedule">
+         <h2>ГРАФИК ВЫСТУПЛЕНИЙ</h2>
+         <button type="button" id="btn-day-one" class="day-btn active">17 ИЮЛЯ</button>
+         <button type="button" id="btn-day-two" class="day-btn">18 ИЮЛЯ</button>
+         <div id="day-one">
+            <div class='performance'>
+               <p>17:00</p>
+               <h4>Wage War</h4>
+            </div>
+            <div class="performance">
+               <p>19:00</p>
+               <h4>Knocked Loose</h4>
+            </div>
+            <div class="performance">
+               <p>21:00</p>
+               <h4>Motionless In White</h4>
+            </div>
+         </div>
+         <div id="day-two">
+            <div class='performance'>
+               <p>17:00</p>
+               <h4>Thrown</h4>
+            </div>
+            <div class="performance">
+               <p>19:00</p>
+               <h4>Kublai Khan TX</h4>
+            </div>
+            <div class="performance">
+               <p>21:00</p>
+               <h4>Spiritbox</h4>
+            </div>
+         </div>
+      </section>
+      <section id="Atmosphere">
+         <h2>АТСМОСФЕРА ФЕСТИВАЛЯ</h2>
+         <div class="gallery">
+            <img src="IMAGES/KLSHOW.jpg">
+            <img src="IMAGES/DEAD.jpg">
+            <img src="IMAGES/CROWD.jpg">
+         </div>
+      </section>
+      <section id="Tickets">
+         <h2>БИЛЕТЫ НА ФЕСТИВАЛЬ</h2>
+         <div class="ticket-cards">
+            <article class="ticket">
+               <h1>STANDARD</h1>
+               <p class="price">4 990 P</p>
+               <p>Доступ на оба дня</p>
+               <p>Общая фан-зона</p>
+               <a class="ticket-btn" href="">КУПИТЬ БИЛЕТ</a>
+            </article>
+            <article class="ticket vip">
+               <span class="vip-badge">ЛУЧШИЙ ВЫБОР</span>
+               <h1>VIP</h1>
+               <p class="price">8 990 P</p>
+               <p>Доступ на оба дня</p>
+               <p>Отдельная фан-зона</p>
+               <a class="ticket-btn" href="">КУПИТЬ БИЛЕТ</a>
+            </article>
+         </div>
+      </section>
+   </main>
+   <footer>
+
+      <div id="name-foot"><h4>IRON PULSE FEST</h4>
+      <p class="copyright">© 2027 IRON PULSE FEST</p></div>
+      <div id="info-foot"><a href="#Lineup">Lineup</a>
+      <a href="#Schedule">Schedule</a>
+      <a href="#Tickets">Tickets</a></div>
+   </footer>
+<script src="script.js"></script>
+</body>
+</html>

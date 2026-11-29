@@ -1,0 +1,486 @@
+body {
+   background-color: #0B0b0f;
+   color: #FFFFFF;
+   margin: 0;
+   font-family: "Inter", sans-serif;
+   background-image: 
+      linear-gradient(
+         rgba(0,0,0,0.6),
+         rgba(0,0,0,0.6)
+      ), 
+      url("IMAGES/crimson_beams_in_velvet_darkness_HQ.jpg");
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+
+h1, h2, h3, h4 {
+   font-family: "Oswald", sans-serif;
+}
+
+
+
+header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 18px 40px;
+   background-color: #0B0B0F;
+   border-bottom: 1px solid #303034;
+   position: sticky;
+   top: 0;
+   z-index: 100;
+}
+
+
+#name {
+   font-family: "Oswald", sans-serif;
+   color: #ED493E;
+   font-size: 30px;
+   font-weight: 700;
+   letter-spacing: 1px;
+   margin: 0;
+}
+
+nav {
+   display: flex;
+   gap: 30px;
+}
+nav a {
+   color: #FFFFFF;
+   text-decoration: none;
+   transition: color 0.3s ease;
+   font-size: 14px;
+   font-weight: 600;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+}
+
+nav a:hover{
+   color: #ED493E;
+}
+
+
+#Hero {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   max-width: 1200px;
+   margin: 60px auto 0px;
+   min-height: 550px;
+}
+
+#info {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   align-items: start;
+   justify-content: center;
+   padding: 40px 30px;
+}
+#info > * {
+   margin: 0;
+}
+
+#disc{
+   color: #a8a8ab;
+}
+
+#date{
+   color: #ED493E;
+   font-weight: 600;
+   letter-spacing: 2px;
+}
+
+#Hero img {
+   width:100%;
+   height: 600px;
+   object-fit: cover;
+}
+
+#Hero a{
+   text-decoration: none;
+   color: #FFFFFF;
+}
+
+#Hero h1 {
+   font-size: 76px;
+   font-weight: 700;
+   color: #FFFFFF;
+   line-height: 1.05;
+}
+
+#motto {
+   font-size: 28px;
+   font-weight: 600;
+   color: #ED493E;
+}
+
+.buy_tick {
+   padding: 13px 30px;
+   background-color: #ED493E;
+   border-radius: 6px;
+   transition: baclground-color 0.3s ease;
+   transition: transform 0.3s ease;
+}
+
+.buy_tick:hover{
+   background-color: #FF5A50;
+   transform: translateY(-5px);
+}
+
+.cards {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   gap: 24px;
+}
+
+#Lineup {
+   max-width: 1200px;
+   margin: 80px auto 0px;
+}
+
+.band-card img {
+   height: 220px;
+   width: 100%;
+   object-fit: cover;
+}
+
+.band-card {
+   background-color: #171719;
+   transition: transform 0.3s ease;
+   border: 1px solid #303034;
+   border-radius: 8px;
+   overflow: hidden;
+}
+
+.vip {
+   border: 2px solid;
+   border-color: #ED493E;
+   position: relative;
+}
+
+
+
+
+.vip-badge {
+   background-color: #ED493E;
+   color: #FFFFFF;
+   padding: 6px 12px;
+   font-size: 12px;
+   border-radius: 6px;
+   position: absolute;
+   top: 20px;
+   right: 20px;
+}
+
+.price {
+   border-bottom: 1px solid ;
+   border-color:#454549 ;
+}
+
+.band-card:hover{
+   transform:scale(1.05);
+   border-color: #ED493E;
+}
+
+.band-card:hover .band-info h3 {
+   background-position: 0 0;
+}
+
+.band-card p{
+   color: #ED493E;
+}
+
+.band-info{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;   
+   padding: 20px;
+}
+
+.band-info h3, .band-info p{
+   margin: 0px;
+}
+
+.band-info h3{
+   font-size: 28px;
+   font-weight: 600;
+   letter-spacing: 1px;
+
+   background: linear-gradient(to right, #ED493E 50%, #FFFFFF 50%);
+   background-size: 200% 100%;
+   background-position: 100% 0;
+
+   background-clip: text;
+
+   color: transparent;
+
+
+   transition: background-position 0.3s ease;
+}
+
+.band-info p{
+   font-size: 13px;
+   font-weight: 600;
+}
+
+.performance {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   border-bottom: 1px solid #454549;
+   padding: 24px 20px;
+   transition: background-color 0.3s ease;
+}
+
+.performance:hover{
+   background-color: #171719;
+
+}
+
+.performance p{
+   color: #ED493E;
+   font-size: 24px;
+   font-family: "Oswald", sans-serif;
+   margin: 0;
+}
+.performance h4{
+   margin: 0;
+   font-size: 26px;
+   font-weight: 600;
+   font-family: "Oswald", sans-serif;
+}
+
+#day-two {
+   display:none;
+}
+
+.day-btn {
+   background-color: #303030;
+   color: #FFFFFF;
+   padding: 12px 24px;
+   border: none;
+   border-radius: 6px;
+   font-size: 18px;
+   font-family: "Oswald", sans-serif;
+   letter-spacing: 1px;
+   cursor: pointer;
+   transition: background-color 0.3 ease;
+}
+
+.day-btn:not(.active):hover{
+   background-color: #454549;
+}
+
+.active {
+   background-color: #ED493E;
+}
+
+#Schedule {
+   max-width: 1200px;
+   margin: 80px auto 0px;
+}
+
+#Atmosphere {
+   max-width: 1200px;
+   margin: 80px auto 0px;
+}
+
+
+.gallery {
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   grid-template-rows: 200px 200px;
+   gap: 20px;
+}
+
+.gallery img:first-child {
+   grid-row: span 2;
+   grid-column: span 2;
+}
+
+.gallery img:hover{
+   transform: scale(1.05);
+}
+
+.gallery img {
+   transition: transform 0.3s ease;
+}
+
+.gallery img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+#Tickets {
+   max-width: 1200px;
+   margin: 80px auto 0px;
+}
+
+
+
+.ticket-cards {
+   display: flex;
+   gap: 24px;
+}
+
+.ticket {
+   display: flex;
+   flex-direction: column;
+   gap: 16px;
+   flex: 1;
+   background-color: #171719;
+   padding: 32px;
+   border-radius: 8px;
+
+}
+
+.price {
+   font-size: 36px;
+   font-weight: 700;
+}
+
+.ticket-btn {
+   display: inline-block;
+   color: #FFFFFF;
+   text-decoration: none;
+   text-align: center;
+   padding: 10px;
+   background-color: #ED493E;
+   border-radius: 6px;
+   margin-top:auto ;
+   transition: background-color 0.25s ease;
+   transition:transform 0.25s ease ;
+}
+
+.ticket-btn:hover{
+   background-color: #FF5A50;
+   transform: translateY(-5px);
+}
+
+
+footer{
+   display: flex;
+   justify-content: space-between;
+   padding: 25px 50px;
+   max-width: 1200px;
+   margin: 10px auto 0px;
+   border-top: 1px solid #303034;
+}
+
+footer h4{
+   color:#ED493E;
+}
+
+footer a{
+   text-decoration: none;
+   color: #FFFFFF;
+   transition: color 0.3s ease;
+}
+
+footer a:hover{
+   color: #ED493E;
+}
+
+.copyright{
+   color: #919198;
+   font-size: 13px;
+}
+
+#info-foot {
+   display: flex;
+   flex-direction: row;
+   gap: 10px;
+   align-items: center;
+}
+
+
+@media (max-width: 900px){
+   #Hero{
+      grid-template-columns: 1fr;
+      padding: 0 16px;
+   }
+
+   #Hero img {
+   width:100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+
+   #info {
+      gap: 16px;
+      justify-content: flex-start;
+      padding: 20px 0;
+   }
+
+   #info > *{
+      margin: 0;
+   }
+   .cards{
+      grid-template-columns: 1fr 1fr;
+   }
+   #Hero, #Lineup, #Schedule, #Atmosphere, #Tickets{
+      padding-left: 20px;
+      padding-right: 20px;
+   }
+}
+
+@media (max-width: 600px){
+   .cards {
+      grid-template-columns: 1fr;
+   }
+   .ticket-cards{
+      flex-direction: column;
+   }
+   .gallery{
+      grid-template-columns: 1fr;
+      grid-template-rows: none;
+   }
+   .gallery img {
+      height: 220px;
+   }
+   .gallery img:first-child {
+   grid-row: auto;
+   grid-column: auto;
+   }
+   header {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding: 25px 30px;
+   background-color: #171719;
+   }
+      
+   #info {
+      gap: 16px;
+      justify-content: flex-start;
+      padding: 20px 0;
+   }
+   #info > *{
+      margin: 0;
+   }
+   #Hero{
+      padding: 0 16px;
+   }
+   footer{
+      padding: 25px 30px;
+   }
+   
+   #Hero h1{
+      font-size: 44px;
+   }
+   #Hero img {
+   width:100%;
+   height: 100%;
+   object-fit: cover;
+   }
+
+}
+
+html {
+   scroll-behavior: smooth;
+}
