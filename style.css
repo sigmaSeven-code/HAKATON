@@ -20,6 +20,7 @@ h1, h2, h3, h4 {
 }
 
 
+/* Горизонтальный флексбокс с пространством между названим и навигацией */
 
 header {
    display: flex;
@@ -43,6 +44,7 @@ header {
    margin: 0;
 }
 
+
 nav {
    display: flex;
    gap: 30px;
@@ -61,7 +63,7 @@ nav a:hover{
    color: #ED493E;
 }
 
-
+/*Двух колоночная верстка. В первой информация, во второй фотография */
 #Hero {
    display: grid;
    grid-template-columns: 1fr 1fr;
@@ -69,6 +71,8 @@ nav a:hover{
    margin: 60px auto 0px;
    min-height: 550px;
 }
+
+/* Flexbox: вертикальное расположение */
 
 #info {
    display: flex;
@@ -128,6 +132,10 @@ nav a:hover{
    background-color: #FF5A50;
    transform: translateY(-5px);
 }
+
+/* Сетка GRID карточек муз групп
+На широких экранах три колонки*/
+
 
 .cards {
    display: grid;
@@ -225,6 +233,9 @@ nav a:hover{
    font-weight: 600;
 }
 
+
+/* Flexbox: время выступлений слева, группы справа */
+
 .performance {
    display: flex;
    flex-direction: row;
@@ -288,6 +299,7 @@ nav a:hover{
    margin: 80px auto 0px;
 }
 
+/* Галлерея фотографий с ассиметрией*/
 
 .gallery {
    display: grid;
@@ -321,11 +333,15 @@ nav a:hover{
 }
 
 
+/* две карточки билетов*/
 
 .ticket-cards {
    display: flex;
    gap: 24px;
 }
+
+/* Вертикальное расположение содержимого билета*/
+
 
 .ticket {
    display: flex;
@@ -362,6 +378,8 @@ nav a:hover{
 }
 
 
+/* информация о фестивале и навигация по разным сторонам сайта*/
+
 footer{
    display: flex;
    justify-content: space-between;
@@ -397,6 +415,7 @@ footer a:hover{
    align-items: center;
 }
 
+/* Планшетная версия. Hero в одну колонку, сетка музыкантов в две*/
 
 @media (max-width: 900px){
    #Hero{
@@ -428,6 +447,9 @@ footer a:hover{
       padding-right: 20px;
    }
 }
+
+/* Мобильная версия. Все в одну колонку */
+
 
 @media (max-width: 600px){
    .cards {
